@@ -15,7 +15,7 @@
 #### 강의 노트 
 
 [강의 1 - 강의 소개]
-(https://github.com/dknife/201502_Graphics/blob/master/LectureNotes/Lec1_Intro.pdf)
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec1_Intro.pdf)
 
 
 ------------------

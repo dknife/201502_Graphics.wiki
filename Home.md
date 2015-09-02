@@ -14,7 +14,9 @@
 
 #### 자원
 
-MS Windows용 freeglut 라이브러리: 다운로드()
+MS Windows용 freeglut 라이브러리: 
+32비트 버전 다운로드(https://github.com/dknife/201502_Graphics.git)
+32비트 버전 다운로드(https://github.com/dknife/201502_Graphics.git)
 
 
 #### 강의 노트 

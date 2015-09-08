@@ -26,5 +26,10 @@ MS Windows용 freeglut 라이브러리:
 [강의 1 - 강의 소개]
 (https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec1_Intro.pdf)
 
+[강의 2 - 그래픽스 소개]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)
+
+[강의 3 - OpenGL 실습 시작]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)
 
 ------------------

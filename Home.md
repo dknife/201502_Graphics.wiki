@@ -33,3 +33,5 @@ MS Windows용 freeglut 라이브러리:
 (https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
 
 ------------------
+
+[[3DG2015실습1-1|3DG2015실습1-1]] 첫 OpenGL 프로그램

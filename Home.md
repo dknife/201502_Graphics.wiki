@@ -49,5 +49,5 @@ MS Windows용 freeglut 라이브러리:
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex03_Scene.PNG width=100>
 [3DG2015실습3-3](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_Scene/Ex03_Scene/main.cpp) 장면 꾸미기
 
-<img src= width=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex03_Camera.PNG width=100>
 [3DG2015실습3-4](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_Scene/Ex03_Scene/main.cpp) 간단한 카메라 조작

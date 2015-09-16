@@ -36,4 +36,4 @@ MS Windows용 freeglut 라이브러리:
 
 [[3DG2015실습1-1|3DG2015실습1-1]] 첫 OpenGL 프로그램
 
-[[3DG2015실습3-1|3DG2015실습3-1]] 마름모 꼴 그리기
+[3DG2015실습3-1](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_basicPolygon/Ex03_basicPolygon/main.cpp) 마름모 꼴 그리기

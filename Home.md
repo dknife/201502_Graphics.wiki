@@ -38,4 +38,5 @@ MS Windows용 freeglut 라이브러리:
 
 [3DG2015실습3-1](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_basicPolygon/Ex03_basicPolygon/main.cpp) 마름모 꼴 그리기
 
+<img src=https://github.com/dknife/201501LEC_OOP_JAVA/blob/master/images/radioButtonEx.PNG width=100>
 [3DG2015실습3-1](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_Circle/Ex03_Circle/main.cpp) 구 그리기

@@ -39,4 +39,6 @@ MS Windows용 freeglut 라이브러리:
 [3DG2015실습3-1](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_basicPolygon/Ex03_basicPolygon/main.cpp) 마름모 꼴 그리기
 
 <img src=https://github.com/dknife/201502_Graphics/raw/master/ExCodes/images/Ex03_Circle.PNG width=100>
-[3DG2015실습3-1](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_Circle/Ex03_Circle/main.cpp) 구 그리기
+[3DG2015실습3-2](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_Circle/Ex03_Circle/main.cpp) 구 그리기
+
+[3DG2015실습3-3](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_Scene/Ex03_Scene/main.cpp) 장면 꾸미기

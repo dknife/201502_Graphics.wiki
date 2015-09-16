@@ -32,6 +32,11 @@ MS Windows용 freeglut 라이브러리:
 [강의 3 - OpenGL 실습 시작]
 (https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
 
+#### 과제
+
+과제 1: OpenGL 프로그램을 집에서 작성하기
+
+과제 2: 입체 도형(육면체)를 그리고 원근 투영 카메라로 관찰하라.
 ------------------
 
 [[3DG2015실습1-1|3DG2015실습1-1]] 첫 OpenGL 프로그램

@@ -63,4 +63,4 @@ MS Windows용 freeglut 라이브러리:
 [3DG2015실습4-3](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex04_SceneWithTransforms/Ex04_SceneWithTransforms/main.cpp) 변환으로 장면 구성하기
 
 <img src= width=100>
-[3DG2015실습4-4](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex04_TransformBasics/Ex04_TransformBasics/main.cpp)회전을 포함한 변환 적용
+[3DG2015실습4-4](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex04_RotationBasic/Ex04_RotationBasic/main.cpp)회전을 포함한 변환 적용

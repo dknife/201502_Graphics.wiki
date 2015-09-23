@@ -59,7 +59,7 @@ MS Windows용 freeglut 라이브러리:
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex04_TransformBasic.PNG width=100>
 [3DG2015실습4-2](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex04_TransformBasics/Ex04_TransformBasics/main.cpp) 변환 실습 기초 프로그램
 
-<img src= width=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex04_TransformScene.PNG width=100>
 [3DG2015실습4-3](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex04_SceneWithTransforms/Ex04_SceneWithTransforms/main.cpp) 변환으로 장면 구성하기
 
 <img src= width=100>

@@ -52,7 +52,8 @@ MS Windows용 freeglut 라이브러리:
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex03_Camera.PNG width=100>
 [3DG2015실습3-4](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_Scene/Ex03_Scene/main.cpp) 간단한 카메라 조작
 
-<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex03_Camera.PNG width=100>
+<img src= width=100>
 [3DG2015실습4-1](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex04_DepthBuffer/Ex04_DepthBuffer/main.cpp) 카메라 이동과 깊이 버퍼
 
+<img src= width=100>
 [3DG2015실습4-2](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex04_TransformBasics/Ex04_TransformBasics/main.cpp) 변환 실습 기초 프로그램

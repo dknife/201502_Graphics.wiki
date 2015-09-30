@@ -75,4 +75,4 @@ MS Windows용 freeglut 라이브러리:
 [3DG2015실습5-1](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex05_HierarchyRobot/Ex05_HierarchyRobot/main.cpp)계층적 모델링이 적용된 로봇 팔
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex05_robotArm.PNG width=100>
-[3DG2015실습5-2](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex05_HierarchyRobot/Ex05_HierarchyRobot/main.cpp)가상의 태양계
+[3DG2015실습5-2](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex05_02_SolarSystemBasic/Ex05_02_SolarSystemBasic/main.cpp)가상의 태양계

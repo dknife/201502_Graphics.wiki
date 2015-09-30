@@ -40,6 +40,8 @@ MS Windows용 freeglut 라이브러리:
 
 #### 수시평가
 
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex04_DepthBuffer.PNG width=100>
+[답안 예시](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex04_DepthBuffer/Ex04_DepthBuffer/main.cpp)
 수시 1: 박스를 연결하여 간단한 로봇 팔을 만들어 보라.
 
 ------------------

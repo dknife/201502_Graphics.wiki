@@ -38,6 +38,8 @@ MS Windows용 freeglut 라이브러리:
 
 과제 2: 입체 도형(육면체)를 그리고 원근 투영 카메라로 관찰하라.
 
+과제 3: 가상의 태양계 예제를 개선하여 행성 두 개를 추가하고 각각의 행성에 위성을 하나씩 추가해 보라.
+
 #### 수시평가
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/quiz01.PNG width=100>

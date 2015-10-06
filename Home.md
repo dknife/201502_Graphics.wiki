@@ -32,6 +32,9 @@ MS Windows용 freeglut 라이브러리:
 [강의 3 - OpenGL 실습 시작]
 (https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
 
+[강의 4 - 변환]
+(https://github.com/dknife/201502_Graphics/blob/master/LectureNotes/Lec4_OpenGLTransform.pdf)
+
 #### 과제
 
 과제 1: OpenGL 프로그램을 집에서 작성하기

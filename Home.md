@@ -33,7 +33,7 @@ MS Windows용 freeglut 라이브러리:
 (https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
 
 [강의 4 - 변환]
-(https://github.com/dknife/201502_Graphics/blob/master/LectureNotes/Lec4_OpenGLTransform.pdf)
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
 
 #### 과제
 

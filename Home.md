@@ -96,3 +96,8 @@ MS Windows용 freeglut 라이브러리:
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_2_AspPers.PNG height=100>
 [3DG2015실습6-2]
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex06_AspectRatioOrtho/Ex06_AspectRatioOrtho/main.cpp) Aspect Ratio를 고려한 카메라 설정/카메라 변경
+
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_2_AspOrtho.PNG height=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_2_AspPers.PNG height=100>
+[3DG2015실습6-3]
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex06_AspectRatioOrtho/Ex06_AspectRatioOrtho/main.cpp) Zoom In/Out

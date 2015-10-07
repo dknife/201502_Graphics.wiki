@@ -87,3 +87,7 @@ MS Windows용 freeglut 라이브러리:
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_aspectRatio.PNG height=100>
 [3DG2015실습6-1]
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex06_aspectRatio/Ex06_aspectRatio/main.cpp) Aspect Ratio를 고려한 카메라 설정
+
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_aspectRatio.PNG height=100>
+[3DG2015실습6-1]
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex06_aspectRatio/Ex06_aspectRatio/main.cpp) Aspect Ratio를 고려한 카메라 설정/카메라 변경

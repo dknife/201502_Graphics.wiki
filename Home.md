@@ -44,11 +44,15 @@ MS Windows용 freeglut 라이브러리:
 
 과제 3: 가상의 태양계 예제를 개선하여 행성 두 개를 추가하고 각각의 행성에 위성을 하나씩 추가해 보라.
 
+과제 4: 현재 카메라 코드를 활용하여 위치를 자유롭게 움직일 수 있는 카메라 모델로 개선하라.
+
 #### 수시평가
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/quiz01.PNG width=100>
 [답안 예시](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Quiz01_Arm/Quiz01_Arm/main.cpp)
 수시 1: 박스를 연결하여 간단한 로봇 팔을 만들어 보라.
+
+수시 2: 오픈지엘 동작 환경 설정하기.
 
 ------------------
 

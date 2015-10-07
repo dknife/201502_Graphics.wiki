@@ -84,5 +84,6 @@ MS Windows용 freeglut 라이브러리:
 [3DG2015실습5-2](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex05_02_SolarSystemBasic/Ex05_02_SolarSystemBasic/main.cpp)가상의 태양계
 
 
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_aspectRatio.PNG height=100>
 [3DG2015실습6-1]
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex06_aspectRatio/Ex06_aspectRatio/main.cpp) Aspect Ratio를 고려한 카메라 설정

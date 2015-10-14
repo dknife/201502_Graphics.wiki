@@ -111,3 +111,7 @@ MS Windows용 freeglut 라이브러리:
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/cameraControl.PNG height=100>
 [3DG2015실습7-1]
 (https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex07_CameraGeoControl/Ex07_CameraGeoControl) Camera Move
+
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/cameraControl.PNG height=100>
+[3DG2015실습7-2]
+(https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex07_CameraGeoControl/Ex07_CameraGeoControl) 조명 설정 기초

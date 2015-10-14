@@ -107,3 +107,8 @@ MS Windows용 freeglut 라이브러리:
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_3_zoom2.PNG height=100>
 [3DG2015실습6-3]
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex06_3_zoom/Ex06_3_zoom/main.cpp) Zoom In/Out
+
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_3_zoom1.PNG height=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_3_zoom2.PNG height=100>
+[3DG2015실습7-1]
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex06_3_zoom/Ex06_3_zoom/main.cpp) Camera Move

@@ -120,3 +120,7 @@ MS Windows용 freeglut 라이브러리:
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex08_lightBallsSpotLight.PNG height=100>
 [3DG2015실습8-1]
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08LightBalls/Ex08LightBalls/main.cpp) 점광원, 방향광원, 집중광원 테스트
+
+<img src= height=100>
+[3DG2015실습8-2]
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08LightBalls/Ex08LightBalls/main.cpp) 법선벡터 설정\

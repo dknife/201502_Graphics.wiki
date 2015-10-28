@@ -116,6 +116,6 @@ MS Windows용 freeglut 라이브러리:
 [3DG2015실습7-2]
 (https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex07_LightingBasics/Ex07_LightingBasics) 조명 설정 기초
 
-<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex07_02_LightingBasics.PNG height=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/lightBalls1.PNG height=100>
 [3DG2015실습8-1]
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08LightBalls/Ex08LightBalls/main.cpp) 점광원 테스트

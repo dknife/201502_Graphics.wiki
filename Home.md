@@ -123,4 +123,4 @@ MS Windows용 freeglut 라이브러리:
 
 <img src= height=100>
 [3DG2015실습8-2]
-(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08LightBalls/Ex08LightBalls/main.cpp) 법선벡터 설정\
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08_02_normalvector/Ex08_02_normalvector/main.cpp) 법선벡터 설정

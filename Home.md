@@ -118,4 +118,4 @@ MS Windows용 freeglut 라이브러리:
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/lightBalls1.PNG height=100>
 [3DG2015실습8-1]
-(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08LightBalls/Ex08LightBalls/main.cpp) 점광원 테스트
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08LightBalls/Ex08LightBalls/main.cpp) 점광원, 방향광원, 집중광원 테스트

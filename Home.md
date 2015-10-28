@@ -52,6 +52,8 @@ MS Windows용 freeglut 라이브러리:
 
 과제 4: 현재 카메라 코드를 활용하여 위치를 자유롭게 움직일 수 있는 카메라 모델로 개선하라.
 
+과제 5: 임의의 모양으로 지형을 생성하여 이 지형에 조명을 비추는 코드를 작성하고, 소스코드와 결과를 제출한다.
+
 #### 수시평가
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/quiz01.PNG width=100>

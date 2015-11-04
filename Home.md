@@ -62,6 +62,8 @@ female1.sms(https://github.com/dknife/201502_Graphics/raw/master/ExCodes/Data/fe
 
 과제 5: 임의의 모양으로 지형을 생성하여 이 지형에 조명을 비추는 코드를 작성하고, 소스코드와 결과를 제출한다.
 
+과제 6: 메시를 렌더링하면서 각 정점의 법선 벡터를 함께 가시화한다.
+
 #### 수시평가
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/quiz01.PNG width=100>

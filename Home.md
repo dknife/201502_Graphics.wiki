@@ -142,3 +142,6 @@ female1.sms(https://github.com/dknife/201502_Graphics/raw/master/ExCodes/Data/fe
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0901_meshPoints.PNG height=100>
 [3DG2015실습9-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex09_1_MeshLoad/MeshLoad) 메시 데이터 읽어 점 그리기
+
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0901_meshPoints.PNG height=100>
+[3DG2015실습9-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex09_1_MeshLoad/MeshLoad) 메시 데이터 와어어프레임으로 그리기

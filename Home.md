@@ -45,6 +45,9 @@ MS Windows용 freeglut 라이브러리:
 [강의 7 - 조명 2]
 (https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec7_OGLLightingB.pdf)
 
+[메시 데이터]
+(https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Data)
+
 #### 과제
 
 과제 1: OpenGL 프로그램을 집에서 작성하기

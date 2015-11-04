@@ -151,7 +151,7 @@ female1.sms(https://github.com/dknife/201502_Graphics/raw/master/ExCodes/Data/fe
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0903_flatShading.PNG height=100>
 [3DG2015실습9-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex0903_FlatShading) 플랫 세이딩
 
-<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0903_flatShading.PNG height=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0904_SmoothShading.PNG height=100>
 [3DG2015실습9-4](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex0904_SmoothShading/Ex0904_SmoothShading) Smooth 세이딩
 
 

@@ -43,7 +43,7 @@ MS Windows용 freeglut 라이브러리:
 (https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec6_OGLLightingA.pdf)
 
 [강의 7 - 조명 2]
-(https://github.com/dknife/201502_Graphics/blob/master/LectureNotes/Lec7_OGLLightingB.pdf)
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec7_OGLLightingB.pdf)
 
 #### 과제
 

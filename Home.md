@@ -139,3 +139,6 @@ female1.sms(https://github.com/dknife/201502_Graphics/raw/master/ExCodes/Data/fe
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex08_twoFace2.PNG height=100>
 [3DG2015실습8-2]
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08_NormalsOnTwoFaces/Ex08_NormalsOnTwoFaces/main.cpp) 두 개의 면에 법선벡터 설정
+
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex08_twoFace1.PNG height=100>
+[3DG2015실습9-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex09_1_MeshLoad/MeshLoad) 메시 데이터 읽어 점 그리기

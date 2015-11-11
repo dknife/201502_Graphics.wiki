@@ -161,4 +161,4 @@ female1.sms(https://github.com/dknife/201502_Graphics/raw/master/ExCodes/Data/fe
 [3DG2015실습10-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1002_TerrainFacets/Ex1002_TerrainFacets) 지형 음영
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex01002_terrainShaded.PNG height=100>
-[3DG2015실습10-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1002_TerrainFacets/Ex1002_TerrainFacets) 법선 조작을 통한 음영 표현
+[3DG2015실습10-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1003_PerturbedNormals/Ex1003_PerturbedNormals) 법선 조작을 통한 음영 표현

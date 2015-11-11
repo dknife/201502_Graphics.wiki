@@ -157,5 +157,5 @@ female1.sms(https://github.com/dknife/201502_Graphics/raw/master/ExCodes/Data/fe
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1001_TerrainBasics.PNG height=100>
 [3DG2015실습10-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1001_Terrain/Ex1001_Terrain) 지형 그리기 기초 코드
 
-<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1001_TerrainBasics.PNG height=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex01002_terrainShaded.PNG height=100>
 [3DG2015실습10-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1002_TerrainFacets/Ex1002_TerrainFacets) 지형 음영

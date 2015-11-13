@@ -64,6 +64,8 @@ MS Windows용 freeglut 라이브러리:
 
 과제 6: 메시를 렌더링하면서 각 정점의 법선 벡터를 함께 가시화한다.
 
+과제 7: 법선을 조작하여 평면에 굴곡의 착시를 만들기 (움푹 들어가게)
+
 #### 수시평가
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/quiz01.PNG width=100>
@@ -71,6 +73,8 @@ MS Windows용 freeglut 라이브러리:
 수시 1: 박스를 연결하여 간단한 로봇 팔을 만들어 보라.
 
 수시 2: 오픈지엘 동작 환경 설정하기.
+
+수시 3: 
 
 ------------------
 

@@ -46,7 +46,7 @@ MS Windows용 freeglut 라이브러리:
 (https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec7_OGLLightingB.pdf)
 
 [강의 8 - 텍스처]
-(https://github.com/dknife/201502_Graphics/blob/master/LectureNotes/Lec8_textureA.pdf)
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec8_textureA.pdf)
 
 [강의 7 보조 자료 메시 데이터]
 (https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Data)

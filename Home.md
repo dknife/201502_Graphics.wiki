@@ -52,6 +52,11 @@ MS Windows용 freeglut 라이브러리:
 (https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Data)
 [female1.sms](https://github.com/dknife/201502_Graphics/raw/master/ExCodes/Data/female1.sms)
 
+[강의 8 보조 자료 - STB Image Loader]
+
+[STBImage.cpp](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.cpp)
+[STBImage.h](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.h)
+
 #### 과제
 
 과제 1: OpenGL 프로그램을 집에서 작성하기

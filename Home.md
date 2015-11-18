@@ -186,4 +186,4 @@ MS Windows용 freeglut 라이브러리:
 [3DG2015실습11-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_03_ImageTexture/Ex11_03_ImageTexture) 이미지 읽어 텍스처로 사용하기
 
 <img src= height=100>
-[3DG2015실습11-4](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_03_ImageTexture/Ex11_03_ImageTexture) 텍스처 좌표 자동 생성 
+[3DG2015실습11-4](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1104_SphereMap/Ex1104_SphereMap) 텍스처 좌표 자동 생성 

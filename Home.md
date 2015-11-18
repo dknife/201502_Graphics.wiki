@@ -176,14 +176,14 @@ MS Windows용 freeglut 라이브러리:
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1004_PerturbedNormals.PNG height=100>
 [3DG2015실습10-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1003_PerturbedNormals/Ex1003_PerturbedNormals) 법선 조작을 통한 음영 표현
 
-<img src= height=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1101_texture.PNG height=100>
 [3DG2015실습11-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_1_Texture/Ex11_1_Texture) 텍스처 기본
 
-<img src= height=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1102_lightedTexture.PNG height=100>
 [3DG2015실습11-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_02_TextureWithLight/Ex11_02_TextureWithLight) 조명이 적용된 텍스처 매핑
 
-<img src= height=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1103_imageTexture.PNG height=100>
 [3DG2015실습11-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_03_ImageTexture/Ex11_03_ImageTexture) 이미지 읽어 텍스처로 사용하기
 
-<img src= height=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1104_texGen.PNG height=100>
 [3DG2015실습11-4](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1104_SphereMap/Ex1104_SphereMap) 텍스처 좌표 자동 생성 

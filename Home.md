@@ -177,7 +177,7 @@ MS Windows용 freeglut 라이브러리:
 [3DG2015실습10-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1003_PerturbedNormals/Ex1003_PerturbedNormals) 법선 조작을 통한 음영 표현
 
 <img src= height=100>
-[3DG2015실습11-1]() 텍스처 기본
+[3DG2015실습11-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_1_Texture/Ex11_1_Texture) 텍스처 기본
 
 <img src= height=100>
 [3DG2015실습11-1]() 조명이 적용된 텍스처 매핑

@@ -13,14 +13,6 @@
 
 게임프로그래머를 위한 수학과 OpenGL 프로그래밍 - 강영민 - GS인터비전
 
-#### 자원
-
-MS Windows용 freeglut 라이브러리: 
-
-[32비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_32.zip)
-
-[64비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_64.zip)
-
 
 
 ------------------
@@ -190,3 +182,13 @@ MS Windows용 freeglut 라이브러리:
 수시 3: 조명 적용하기
 
 수시 4: 메시 그리기
+
+
+#### 자원
+
+MS Windows용 freeglut 라이브러리: 
+
+[32비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_32.zip)
+
+[64비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_64.zip)
+

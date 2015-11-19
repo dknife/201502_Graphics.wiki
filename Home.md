@@ -17,6 +17,7 @@
 
 ------------------
 
+#### 실습 11 - 텍스처 매핑
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1101_texture.PNG height=100>
 [3DG2015실습11-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_1_Texture/Ex11_1_Texture) 텍스처 기본
@@ -31,7 +32,7 @@
 [3DG2015실습11-4](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1104_SphereMap/Ex1104_SphereMap) 텍스처 좌표 자동 생성 
 
 
-실습 10 - 지형 그리기와 법선을 조작한 음영 표현
+####실습 10 - 지형 그리기와 법선을 조작한 음영 표현
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1001_TerrainBasics.PNG height=100>
 [3DG2015실습10-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1001_Terrain/Ex1001_Terrain) 지형 그리기 기초 코드
@@ -42,7 +43,7 @@
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1004_PerturbedNormals.PNG height=100>
 [3DG2015실습10-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1003_PerturbedNormals/Ex1003_PerturbedNormals) 법선 조작을 통한 음영 표현
 
-실습 9 - 메시 데이터 읽기
+####실습 9 - 메시 데이터 읽기
 
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0901_meshPoints.PNG height=100>
@@ -57,7 +58,7 @@
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0904_SmoothShading.PNG height=100>
 [3DG2015실습9-4](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex0904_SmoothShading/Ex0904_SmoothShading) Smooth 세이딩
 
-실습 8 - 광원과 법선 벡터
+####실습 8 - 광원과 법선 벡터
 
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/lightBalls1.PNG height=100>
@@ -75,7 +76,7 @@
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08_NormalsOnTwoFaces/Ex08_NormalsOnTwoFaces/main.cpp) 두 개의 면에 법선벡터 설정
 
 
-실습 7 - 광원 다루기
+####실습 7 - 광원 다루기
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/cameraControl.PNG height=100>
 [3DG2015실습7-1]
@@ -86,7 +87,7 @@
 (https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex07_LightingBasics/Ex07_LightingBasics) 조명 설정 기초
 
 
-실습 6 - 카메라 조작
+####실습 6 - 카메라 조작
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_aspectRatio.PNG height=100>
 [3DG2015실습6-1]
@@ -103,7 +104,7 @@
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex06_3_zoom/Ex06_3_zoom/main.cpp) Zoom In/Out
 
 
-실습 5 - 계층적 모델링
+####실습 5 - 계층적 모델링
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex05_robotArm.PNG width=100>
 [3DG2015실습5-1](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex05_HierarchyRobot/Ex05_HierarchyRobot/main.cpp)계층적 모델링이 적용된 로봇 팔
@@ -112,7 +113,7 @@
 [3DG2015실습5-2](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex05_02_SolarSystemBasic/Ex05_02_SolarSystemBasic/main.cpp)가상의 태양계
 
 
-실습 4 - 변환의 이해
+####실습 4 - 변환의 이해
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex04_DepthBuffer.PNG width=100>
 [3DG2015실습4-1](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex04_DepthBuffer/Ex04_DepthBuffer/main.cpp) 카메라 이동과 깊이 버퍼
@@ -127,7 +128,7 @@
 [3DG2015실습4-4](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex04_RotationBasic/Ex04_RotationBasic/main.cpp)회전을 포함한 변환 적용
 
 
-실습 3 - 프리미티브를 이용한 그리기
+####실습 3 - 프리미티브를 이용한 그리기
 
 [3DG2015실습3-1](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_basicPolygon/Ex03_basicPolygon/main.cpp) 마름모 꼴 그리기
 
@@ -141,7 +142,7 @@
 [3DG2015실습3-4](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex03_Scene/Ex03_Scene/main.cpp) 간단한 카메라 조작
 
 
-실습 1/2 - OpenGL 설치하고 사용하기
+####실습 1/2 - OpenGL 설치하고 사용하기
 
 
 [[3DG2015실습1-1|3DG2015실습1-1]] 첫 OpenGL 프로그램
@@ -220,4 +221,3 @@ MS Windows용 freeglut 라이브러리:
 [32비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_32.zip)
 
 [64비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_64.zip)
-

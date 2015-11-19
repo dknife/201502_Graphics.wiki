@@ -22,68 +22,6 @@ MS Windows용 freeglut 라이브러리:
 [64비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_64.zip)
 
 
-#### 강의 노트 
-
-[강의 1 - 강의 소개]
-(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec1_Intro.pdf)
-
-[강의 2 - 그래픽스 소개]
-(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)
-
-[강의 3 - OpenGL 실습 시작]
-(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
-
-[강의 4 - 변환]
-(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
-
-[강의 5 - 카메라]
-(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec5_OGLCamera.pdf)
-
-[강의 6 - 조명 1]
-(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec6_OGLLightingA.pdf)
-
-[강의 7 - 조명 2]
-(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec7_OGLLightingB.pdf)
-
-[강의 8 - 텍스처]
-(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec8_textureA.pdf)
-
-[강의 7 보조 자료 메시 데이터]
-(https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Data)
-[female1.sms](https://github.com/dknife/201502_Graphics/raw/master/ExCodes/Data/female1.sms)
-
-[강의 8 보조 자료 - STB Image Loader]
-
-[STBImage.cpp](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.cpp)
-[STBImage.h](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.h)
-
-#### 과제
-
-과제 1: OpenGL 프로그램을 집에서 작성하기
-
-과제 2: 입체 도형(육면체)를 그리고 원근 투영 카메라로 관찰하라.
-
-과제 3: 가상의 태양계 예제를 개선하여 행성 두 개를 추가하고 각각의 행성에 위성을 하나씩 추가해 보라.
-
-과제 4: 현재 카메라 코드를 활용하여 위치를 자유롭게 움직일 수 있는 카메라 모델로 개선하라.
-
-과제 5: 임의의 모양으로 지형을 생성하여 이 지형에 조명을 비추는 코드를 작성하고, 소스코드와 결과를 제출한다.
-
-과제 6: 메시를 렌더링하면서 각 정점의 법선 벡터를 함께 가시화한다.
-
-과제 7: 법선을 조작하여 평면에 굴곡의 착시를 만들기 (움푹 들어가게)
-
-#### 수시평가
-
-<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/quiz01.PNG width=100>
-[답안 예시](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Quiz01_Arm/Quiz01_Arm/main.cpp)
-수시 1: 박스를 연결하여 간단한 로봇 팔을 만들어 보라.
-
-수시 2: 오픈지엘 동작 환경 설정하기.
-
-수시 3: 조명 적용하기
-
-수시 4: 메시 그리기
 
 ------------------
 
@@ -187,3 +125,68 @@ MS Windows용 freeglut 라이브러리:
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1104_texGen.PNG height=100>
 [3DG2015실습11-4](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1104_SphereMap/Ex1104_SphereMap) 텍스처 좌표 자동 생성 
+
+-----------------------
+
+#### 강의 노트 
+
+[강의 1 - 강의 소개]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec1_Intro.pdf)
+
+[강의 2 - 그래픽스 소개]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)
+
+[강의 3 - OpenGL 실습 시작]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
+
+[강의 4 - 변환]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
+
+[강의 5 - 카메라]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec5_OGLCamera.pdf)
+
+[강의 6 - 조명 1]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec6_OGLLightingA.pdf)
+
+[강의 7 - 조명 2]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec7_OGLLightingB.pdf)
+
+[강의 8 - 텍스처]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec8_textureA.pdf)
+
+[강의 7 보조 자료 메시 데이터]
+(https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Data)
+[female1.sms](https://github.com/dknife/201502_Graphics/raw/master/ExCodes/Data/female1.sms)
+
+[강의 8 보조 자료 - STB Image Loader]
+
+[STBImage.cpp](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.cpp)
+[STBImage.h](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.h)
+
+#### 과제
+
+과제 1: OpenGL 프로그램을 집에서 작성하기
+
+과제 2: 입체 도형(육면체)를 그리고 원근 투영 카메라로 관찰하라.
+
+과제 3: 가상의 태양계 예제를 개선하여 행성 두 개를 추가하고 각각의 행성에 위성을 하나씩 추가해 보라.
+
+과제 4: 현재 카메라 코드를 활용하여 위치를 자유롭게 움직일 수 있는 카메라 모델로 개선하라.
+
+과제 5: 임의의 모양으로 지형을 생성하여 이 지형에 조명을 비추는 코드를 작성하고, 소스코드와 결과를 제출한다.
+
+과제 6: 메시를 렌더링하면서 각 정점의 법선 벡터를 함께 가시화한다.
+
+과제 7: 법선을 조작하여 평면에 굴곡의 착시를 만들기 (움푹 들어가게)
+
+#### 수시평가
+
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/quiz01.PNG width=100>
+[답안 예시](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Quiz01_Arm/Quiz01_Arm/main.cpp)
+수시 1: 박스를 연결하여 간단한 로봇 팔을 만들어 보라.
+
+수시 2: 오픈지엘 동작 환경 설정하기.
+
+수시 3: 조명 적용하기
+
+수시 4: 메시 그리기

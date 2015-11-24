@@ -176,6 +176,11 @@
 [강의 8 - 텍스처]
 (https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec8_textureA.pdf)
 
+[강의 9 - 다중 텍스처]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec9_textureA.pdf)
+
+----------------
+
 [강의 7 보조 자료 메시 데이터]
 (https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Data)
 [female1.sms](https://github.com/dknife/201502_Graphics/raw/master/ExCodes/Data/female1.sms)

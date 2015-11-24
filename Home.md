@@ -177,7 +177,7 @@
 (https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec8_textureA.pdf)
 
 [강의 9 - 다중 텍스처]
-(https://github.com/dknife/201502_Graphics/blob/master/LectureNotes/Lec9_multitexture.pdf)
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec9_multitexture.pdf)
 
 ----------------
 

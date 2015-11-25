@@ -17,7 +17,7 @@
 
 ------------------
 
-#### 실습 12 - 복수의 텍스처(Binding) / 텍스처 매핑(TMU)
+#### 실습 12 - 복수의 텍스처 사용하기 (바인딩) / 멀티텍스처링 - 텍스처 매핑 유니트(TMU)
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1201Textures.PNG height=100>
 [3DG2015실습12-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1201_TwoTextures/Ex1201_TwoTextures) 복수의 텍스처 생성과 바인딩

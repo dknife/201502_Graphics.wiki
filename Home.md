@@ -22,6 +22,9 @@
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1201Textures.PNG height=100>
 [3DG2015실습12-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1201_TwoTextures/Ex1201_TwoTextures) 복수의 텍스처 생성과 바인딩
 
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1201Textures.PNG height=100>
+[3DG2015실습12-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1201_TwoTextures/Ex1201_TwoTextures) 멀티텍스처
+
 * windows에서 구현할 경우 필요한 선행 작업 (Glew library 설치)
 1. 라이브러리 다운로드: http://sourceforge.net/projects/glew/
 2. Zip 파일내의 include/GL에 있는 헤더파일들을 적절한 곳으로 이동 (예: C:\Program Files (x86)\Windows Kits\8.1\Include\um\gl)

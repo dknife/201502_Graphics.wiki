@@ -31,7 +31,7 @@
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex13_04_Mirror/Ex13_04_Mirror/main.cpp) 스텐실 거울
 
 [3DG2015실습13-5]
-모션 블러
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex13_04_MotionBlur/Ex13_04_MotionBlur/main.cpp) 모션 블러
 
 #### 실습 12 - 복수 텍스처 사용 (바인딩) / 멀티텍스처링 - 텍스처 매핑 유니트(TMU)
 

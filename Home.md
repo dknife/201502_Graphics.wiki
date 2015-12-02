@@ -19,7 +19,11 @@
 
 #### 실습 13 - 프래그먼트 다루기
 
+
 [3DG2015실습13-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex13_01_BlendedTeapot/Ex13_01_BlendedTeapot) 블렌딩을 적용한 주전자
+
+[3DG2015실습13-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex13_02_ColorMasking/Ex13_02_ColorMasking)컬러 마스킹 연습
+
 
 #### 실습 12 - 복수 텍스처 사용 (바인딩) / 멀티텍스처링 - 텍스처 매핑 유니트(TMU)
 

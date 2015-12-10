@@ -34,7 +34,7 @@
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex13_04_MotionBlur/Ex13_04_MotionBlur/main.cpp) 모션 블러
 
 [3DG2015실습13-6]
-(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex13_04_MotionBlur/Ex13_04_MotionBlur/main.cpp) Accum 버퍼를 이용한 카메라 초점 표현 (공간의 깊이)
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex1305_FocusOut/Ex1305_FocusOut/main.cpp) Accum 버퍼를 이용한 카메라 초점 표현 (공간의 깊이)
 
 #### 실습 12 - 복수 텍스처 사용 (바인딩) / 멀티텍스처링 - 텍스처 매핑 유니트(TMU)
 

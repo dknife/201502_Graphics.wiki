@@ -46,95 +46,155 @@
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1306_DepthOfView.JPG height=100>
 
 [3DG2015실습13-6]
-(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex1305_FocusOut/Ex1305_FocusOut/main.cpp) Accum 버퍼를 이용한 카메라 초점 표현 (공간의 깊이)
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex1305_FocusOut/Ex1305_FocusOut/main.cpp) 
+
+Accum 버퍼를 이용한 카메라 초점 표현 (공간의 깊이)
 
 #### 실습 12 - 복수 텍스처 사용 (바인딩) / 멀티텍스처링 - 텍스처 매핑 유니트(TMU)
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1202_Multitexture.JPG height=100>
+
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1202_Multitexture2.JPG height=100>
 
-[3DG2015실습12-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1202_multitexture/Ex1202_multitexture) 멀티텍스처
+[3DG2015실습12-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1202_multitexture/Ex1202_multitexture) 
+
+멀티텍스처
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1201Textures.PNG height=100>
-[3DG2015실습12-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1201_TwoTextures/Ex1201_TwoTextures) 복수의 텍스처 생성과 바인딩
+
+[3DG2015실습12-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1201_TwoTextures/Ex1201_TwoTextures) 
+
+복수의 텍스처 생성과 바인딩
 
 [[Windows에서 작업할 경우 필요한 선행 작업 (Glew 설치)]]
 
 #### 실습 11 - 텍스처 매핑
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1101_texture.PNG height=100>
-[3DG2015실습11-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_1_Texture/Ex11_1_Texture) 텍스처 기본
+
+[3DG2015실습11-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_1_Texture/Ex11_1_Texture) 
+
+텍스처 기본
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1102_lightedTexture.PNG height=100>
 [3DG2015실습11-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_02_TextureWithLight/Ex11_02_TextureWithLight) 조명이 적용된 텍스처 매핑
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1103_imageTexture.PNG height=100>
-[3DG2015실습11-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_03_ImageTexture/Ex11_03_ImageTexture) 이미지 읽어 텍스처로 사용하기
+
+[3DG2015실습11-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex11_03_ImageTexture/Ex11_03_ImageTexture)
+
+이미지 읽어 텍스처로 사용하기
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1104_texGen.PNG height=100>
-[3DG2015실습11-4](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1104_SphereMap/Ex1104_SphereMap) 텍스처 좌표 자동 생성 
+
+[3DG2015실습11-4](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1104_SphereMap/Ex1104_SphereMap) 
+
+텍스처 좌표 자동 생성 
 
 
 ####실습 10 - 지형 그리기와 법선을 조작한 음영 표현
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1001_TerrainBasics.PNG height=100>
-[3DG2015실습10-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1001_Terrain/Ex1001_Terrain) 지형 그리기 기초 코드
+
+[3DG2015실습10-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1001_Terrain/Ex1001_Terrain) 
+
+지형 그리기 기초 코드
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex01002_terrainShaded.PNG height=100>
-[3DG2015실습10-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1002_TerrainFacets/Ex1002_TerrainFacets) 지형 음영
+
+[3DG2015실습10-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1002_TerrainFacets/Ex1002_TerrainFacets) 
+
+지형 음영
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1004_PerturbedNormals.PNG height=100>
-[3DG2015실습10-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1003_PerturbedNormals/Ex1003_PerturbedNormals) 법선 조작을 통한 음영 표현
+
+[3DG2015실습10-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1003_PerturbedNormals/Ex1003_PerturbedNormals) 
+
+법선 조작을 통한 음영 표현
+
 
 ####실습 9 - 메시 데이터 읽기
 
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0901_meshPoints.PNG height=100>
-[3DG2015실습9-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex09_1_MeshLoad/MeshLoad) 메시 데이터 읽어 점 그리기
+
+[3DG2015실습9-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex09_1_MeshLoad/MeshLoad) 
+
+메시 데이터 읽어 점 그리기
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0902_wireframe.PNG height=100>
-[3DG2015실습9-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex09_02_MeshFaces) 메시 데이터 와어어프레임으로 그리기
+
+[3DG2015실습9-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex09_02_MeshFaces) 
+
+메시 데이터 와어어프레임으로 그리기
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0903_flatShading.PNG height=100>
-[3DG2015실습9-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex0903_FlatShading) 플랫 세이딩
+
+[3DG2015실습9-3](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex0903_FlatShading) 
+
+플랫 세이딩
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0904_SmoothShading.PNG height=100>
-[3DG2015실습9-4](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex0904_SmoothShading/Ex0904_SmoothShading) Smooth 세이딩
+
+[3DG2015실습9-4](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex0904_SmoothShading/Ex0904_SmoothShading)
+
+Smooth 세이딩
+
 
 ####실습 8 - 광원과 법선 벡터
 
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/lightBalls1.PNG height=100>
+
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex08_lightBallsSpotLight.PNG height=100>
+
 [3DG2015실습8-1]
-(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08LightBalls/Ex08LightBalls/main.cpp) 점광원, 방향광원, 집중광원 테스트
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08LightBalls/Ex08LightBalls/main.cpp) 
+
+점광원, 방향광원, 집중광원 테스트
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex08_Normal1.PNG height=100>
+
 [3DG2015실습8-2]
-(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08_02_normalvector/Ex08_02_normalvector/main.cpp) 법선벡터 설정
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08_02_normalvector/Ex08_02_normalvector/main.cpp) 
+
+법선벡터 설정
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex08_twoFace1.PNG height=100>
+
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex08_twoFace2.PNG height=100>
+
 [3DG2015실습8-2]
-(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08_NormalsOnTwoFaces/Ex08_NormalsOnTwoFaces/main.cpp) 두 개의 면에 법선벡터 설정
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex08_NormalsOnTwoFaces/Ex08_NormalsOnTwoFaces/main.cpp) 
+
+두 개의 면에 법선벡터 설정
 
 
 ####실습 7 - 광원 다루기
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/cameraControl.PNG height=100>
+
 [3DG2015실습7-1]
-(https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex07_CameraGeoControl/Ex07_CameraGeoControl) Camera Move
+(https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex07_CameraGeoControl/Ex07_CameraGeoControl) 
+
+Camera Move
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex07_02_LightingBasics.PNG height=100>
+
 [3DG2015실습7-2]
-(https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex07_LightingBasics/Ex07_LightingBasics) 조명 설정 기초
+(https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex07_LightingBasics/Ex07_LightingBasics) 
+
+조명 설정 기초
 
 
 ####실습 6 - 카메라 조작
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_aspectRatio.PNG height=100>
+
 [3DG2015실습6-1]
-(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex06_aspectRatio/Ex06_aspectRatio/main.cpp) Aspect Ratio를 고려한 카메라 설정
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex06_aspectRatio/Ex06_aspectRatio/main.cpp) 
+
+Aspect Ratio를 고려한 카메라 설정
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_2_AspOrtho.PNG height=100>
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex06_2_AspPers.PNG height=100>

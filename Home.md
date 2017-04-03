@@ -20,29 +20,39 @@
 #### 실습 13 - 프래그먼트 다루기
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1301_blendedTeapots.JPG height=100>
+
 [3DG2015실습13-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex13_01_BlendedTeapot/Ex13_01_BlendedTeapot) 블렌딩을 적용한 주전자
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1302_colorMasking.JPG height=100>
+
 [3DG2015실습13-2](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex13_02_ColorMasking/Ex13_02_ColorMasking) 컬러 마스킹 연습
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1303_Stencil.JPG height=100>
+
 [3DG2015실습13-3](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex13_03_Stencil/Ex13_03_Stencil/main.cpp) 스텐실 테스트
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1304_Mirror.JPG height=100>
+
 [3DG2015실습13-4]
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex13_04_Mirror/Ex13_04_Mirror/main.cpp) 스텐실 거울
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1305_MotionBlur.JPG height=100>
+
 [3DG2015실습13-5]
-(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex13_04_MotionBlur/Ex13_04_MotionBlur/main.cpp) 모션 블러
+(https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex13_04_MotionBlur/Ex13_04_MotionBlur/main.cpp) 
+
+모션 블러
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1306_DepthOfView.JPG height=100>
+
 [3DG2015실습13-6]
 (https://github.com/dknife/201502_Graphics/blob/master/ExCodes/Ex1305_FocusOut/Ex1305_FocusOut/main.cpp) Accum 버퍼를 이용한 카메라 초점 표현 (공간의 깊이)
 
 #### 실습 12 - 복수 텍스처 사용 (바인딩) / 멀티텍스처링 - 텍스처 매핑 유니트(TMU)
 
-<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1202_Multitexture.JPG height=100><img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1202_Multitexture2.JPG height=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1202_Multitexture.JPG height=100>
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1202_Multitexture2.JPG height=100>
+
 [3DG2015실습12-1](https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Ex1202_multitexture/Ex1202_multitexture) 멀티텍스처
 
 <img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex1201Textures.PNG height=100>
